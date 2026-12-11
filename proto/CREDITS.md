@@ -7,15 +7,18 @@ redistribuirlo (CC0, MIT con su aviso o Apache-2.0).
 
 - **Microsoft Rocketbox** (personajes, blendshapes y animaciones de mocap): licencia MIT,
   https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md. Uso comercial permitido; hay que
-  conservar el aviso de copyright y la licencia (ver `LICENSE-ROCKETBOX.txt` en esta carpeta).
+  conservar el aviso de copyright y la licencia (ver `LICENSE-ROCKETBOX.txt` en esta carpeta; el front de
+  ARENA publica la misma copia en `/licencias/LICENSE-ROCKETBOX.txt`).
 - **Poly Haven** (texturas y HDRI): CC0 1.0 Universal, https://polyhaven.com/license.
 - **3dassets.dev** (muebles de la sucursal, pack Downtown Office Interiors): CC0 1.0 Universal. La luz horneada
   (lightmap y AO) la genera ARENA con Blender/Cycles: CC0.
-- **Basis Universal** (transcodificador `libs/basis-r187/`, de three.js r187): Apache-2.0, Binomial LLC,
-  https://github.com/BinomialLLC/basis_universal/blob/master/LICENSE.
+- **Basis Universal** (transcodificador `libs/basis-r187/`, de three.js r187): Apache-2.0, Binomial LLC.
+  El texto completo de la licencia y el NOTICE van en `libs/basis-r187/LICENSE` y `NOTICE`, y en
+  `/licencias-terceros.txt` del front.
 - **HeadAudio** (lip-sync en el navegador: código, AudioWorklet y modelo de visemas): licencia MIT,
-  https://github.com/met4citizen/HeadAudio. El aviso va en `LICENSE-HEADAUDIO.txt` (esta carpeta) y
-  en `/licencias-terceros.md` del build (lo genera `build.license` de Vite con todas las dependencias).
+  https://github.com/met4citizen/HeadAudio. El aviso (licencia y copyright) va en `LICENSE-HEADAUDIO.txt`
+  (esta carpeta) y, en el front de ARENA, en `/licencias/LICENSE-HEADAUDIO.txt` y en
+  `/licencias-terceros.txt`, con los avisos de todo el código del bundle.
 
 | Asset                                                                                                   | Autor                                                               | URL                                                                                                                                                    | Licencia                        | Consultado |
 | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------- | ---------- |
